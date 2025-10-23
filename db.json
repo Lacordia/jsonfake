@@ -1,9 +1,13 @@
 {
     "postos": [
         { "id": 1, "razao_social": "Piranga LTDA", "cnpj": "26579379000120", "nome_fantasia": "Piranguinha", "logradouro": "Rua Dos Bobos", "numero": 0, "complemento": "apt 2", "bairro":"Centro", "cidade":"Sao Paulo", "estado": "SP", "cep":"03985050", "telefone":"11988776655", "email":"contato@piranguinha.com", "turno_funcionamento":"SegMatutino-DomNoturno"},
-        { "id": 1, "razao_social": "Piranga LTDA", "cnpj": "26579379000120", "nome_fantasia": "Piranguinha", "logradouro": "Rua Dos Bobos", "numero": 0, "complemento": "apt 2", "bairro":"Centro", "cidade":"Sao Paulo", "estado": "SP", "cep":"03985050", "telefone":"11988776655", "email":"contato@piranguinha.com", "turno_funcionamento":"SegMatutino-DomNoturno"}
+        { "id": 2, "razao_social": "Piranga LTDA", "cnpj": "26579379000120", "nome_fantasia": "Piranguinha2", "logradouro": "Rua Dos Bobos", "numero": 0, "complemento": "apt 2", "bairro":"Centro", "cidade":"Sao Paulo", "estado": "SP", "cep":"03985050", "telefone":"11988776655", "email":"contato@piranguinha.com", "turno_funcionamento":"SegMatutino-DomNoturno"}
     ],
-    "funcionarios": [],
+    "funcionarios": [
+        {"id":1, "NomeCompleto":"Jhon Doe", "CPF":"11111111111", "Cargo":"Administrador", "idPosto":1, "email":"jDoe@piranguinha.com.br", "senha":"asd123"},
+        {"id":2, "NomeCompleto":"João Fejão", "CPF":"22222222222", "Cargo":"Gerente", "idPosto":2, "email":"jFeijao@piranguinha.com.br", "senha":"fgh456"},
+        {"id":3, "NomeCompleto":"Sabo nete", "CPF":"33333333333", "Cargo":"Frentista", "idPosto":1, "email":"jDoe@piranguinha.com.br", "senha":"jkl789"},
+    ],
     "vendivel": [],
     "promocoes": [],
     "bombas": [],
